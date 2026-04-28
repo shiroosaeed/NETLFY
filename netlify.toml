@@ -1,0 +1,7 @@
+[build]
+  command = "echo no build"
+  publish = "."
+
+[[edge_functions]]
+  path = "/*"
+  function = "relay"
